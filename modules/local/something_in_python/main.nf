@@ -23,8 +23,8 @@ process SOME_PYTHON_PROCESS {
     """
     #python ${projectDir}/bin/something_in_python.py ${input_file}
     #python something_in_python.py ${input_file}
-    python ${moduleDir}/../../../bin/something_in_python.py ${input_file}
-    
+    #python ${moduleDir}/../../../bin/something_in_python.py ${input_file}
+    python ${projectDir}/bin/something_in_python.py ${input_file}
 
 
     cat <<-END_VERSIONS > versions.yml
